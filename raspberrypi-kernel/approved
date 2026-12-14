@@ -4,7 +4,7 @@
 # to pi-top-os releases them. Only versions in Raspberry Pi's current package
 # index can be copied.
 
-KERNEL_VERSION="1:6.12.115-1+rpt1"
+KERNEL_VERSION="1:6.12.119-1+rpt1"
 # The kernel packages pi-topOS images install
 KERNEL_PACKAGES_ARMHF="linux-image-rpi-v6 linux-image-rpi-v7 linux-image-rpi-v7l linux-headers-rpi-v6 linux-headers-rpi-v7 linux-headers-rpi-v7l"
 KERNEL_PACKAGES_ARM64="linux-image-rpi-v8"
